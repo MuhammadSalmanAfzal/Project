@@ -1,0 +1,36 @@
+.about-us-container {
+  width: 100%;
+  max-width: 720px;
+  padding: 20px;
+  text-align: justify;
+}
+
+.about-us-heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.about-us-description {
+  font-size: 20px;
+  font-weight: 600;
+  color: #c8e6c9;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.about-us-content {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.plant_logo_right {
+  text-align: right;
+}
+
+.plant_logo_left {
+  text-align: left;
+}
